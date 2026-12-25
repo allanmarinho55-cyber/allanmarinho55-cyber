@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="100%" src="https://vercel.app"/>
+</div>
+
 ## Olá, eu sou o José Allan! 👋
 
 Graduando em Engenharia de Software | Desenvolvedor Full-Stack apaixonado por resolver problemas com código.
